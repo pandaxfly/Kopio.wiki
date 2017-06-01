@@ -36,6 +36,8 @@ Use the beverage store as the example of what can Kopio helps with operation pro
   * Since you have saved hands for ordering and payment process, your hands are better re-allocated to other processes.
 * Can I have a better understanding of my business?
   * Kopio knows which drink sells the best at what time 😉
+* Side notes:
+  * Kopio can also help you customize your menus
 
 ## How to move?
 I will showcase my project prototype in this repo but of course, I won't share you the business proposal here. What I can tell you is that this is a full featured project progressed in multiphase releases. If you are interested enough, you should have understand what are all the features that it going to have. And if you really amazed by the project, [here](mailto:pandaxfly@gmail.com) is my email address, hope to talk with you soon :)
