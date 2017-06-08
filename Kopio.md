@@ -1,7 +1,7 @@
 # Welcome to the Kopio wiki!
-Hi there, this is Yuehao residence in Singapore. I am a young guy who have excessive energy thinking about everyday life. Luckily, I am also a strong believer in Technology that involutes our lives. With both characters bug in me, I create this project trying to solve some real everyday problem.
+Hi there, this is Yuehao residence in Singapore. I am a young guy who have excessive energy thinking about daily life issues. Luckily, I am also a strong believer in Technology. With both characters bug in me, I create this project trying to solve some real everyday problem.
 
-## A real story happens everyday, everywhere in Singapore (probably in other place of the world).
+## A real story happens everyday, everywhere in Singapore (probably in other places of the world).
 Here in Singapore, local beverages (kopi, teh and others) are vital supplement that everyone, no matter old or young, rich or poor, lives on everyday. And this leads to the prosperity of the beverage stores stationed in every hawker centres, food courts and local restaurants. Thinking about all these stores, they provide fair price drinks with low cost when the sales is great. It is always said that the owner of the whole hawker centre is normally the owner of the beverage store in that centre. So if you think a hawker centre as a battle field which profitability is the measurement, beverage shop always wins.
 
 However, if customer buy from a drink store at a peak hour, he/she always waits in the queue to place and pays, then a nice uncle/auntie will proceed to make the kopi, once the kopi is made, another nice uncle/auntie delivers. 
@@ -35,9 +35,9 @@ Use the beverage store as the example of what can Kopio helps with operation pro
 * Can I reduce man power in other operation processes?
   * Since you have saved hands for ordering and payment process, your hands are better re-allocated to other processes.
 * Can I have a better understanding of my business?
-  * Kopio knows which drink sells the best at what time 😉
+  * Kopio knows which drink sells the best at what time 👉 More thoughts here (to update page)
 * Side notes:
-  * Kopio can also help you customize your menus
+  * Kopio can also help you customize your menus (to update)
 
 ## How to move?
 I will showcase my project prototype in this repo but of course, I won't share you the business proposal here. What I can tell you is that this is a full featured project progressed in multiphase releases. If you are interested enough, you should have understand what are all the features that it going to have. And if you really amazed by the project, [here](mailto:pandaxfly@gmail.com) is my email address, hope to talk with you soon :)
