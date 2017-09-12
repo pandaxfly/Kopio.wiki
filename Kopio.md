@@ -1,5 +1,5 @@
 # Welcome to the Kopio wiki!
-Hi there, this is Yuehao residence in Singapore. I am a young guy who have excessive energy thinking about daily life issues. Luckily, I am also a strong believer in Technology. With both characters bug in me, I create this project trying to solve some real everyday problem.
+Hi there, this is Yuehao from Singapore. I am a young guy who have excessive energy thinking about daily life issues. Luckily, I am also a strong believer in Technology. With both characters bug in me, I create this project trying to solve some real everyday problem.
 
 ## A real story happens everyday, everywhere in Singapore (probably in other places of the world).
 Here in Singapore, local beverages (kopi, teh and others) are vital supplement that everyone, no matter old or young, rich or poor, lives on everyday. And this leads to the prosperity of the beverage stores stationed in every hawker centres, food courts and local restaurants. Thinking about all these stores, they provide fair price drinks with low cost when the sales is great. It is always said that the owner of the whole hawker centre is normally the owner of the beverage store in that centre. So if you think a hawker centre as a battle field which profitability is the measurement, beverage shop always wins.
